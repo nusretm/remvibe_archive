@@ -1,3 +1,9 @@
+# UC-NET.04 integration note — 2026-12-07
+
+RVA V3 remains independently usable; UC will link Archive Core into Networking native image for ModFileTransfer. Shared FileSystem Core Cargo identity must be resolved with other consumers; old pinned rev will be reconciled with main at transfer integration, not changed in this documentation increment. No archive format/algorithm change. Windows/Linux self-hosted only; no macOS/hosted/release. [Canonical UC-NET.04](https://github.com/nusretm/remvibe_update_center_common/blob/main/docs/continuity/UC_NET_04.md).
+
+---
+
 # RemVibe Archive — current target
 
 2026-11-25: **ARCHIVE-RUST-01 A–F ACCEPTED AND CLOSED; ARCHIVE-FFI-01 CHECKPOINT A ACCEPTED AND CLOSED; CHECKPOINT B ACCEPTED AND CLOSED; CHECKPOINT C ACCEPTED AND CLOSED; CHECKPOINT D ACCEPTED AND CLOSED; CHECKPOINT E ACCEPTED AND CLOSED; ARCHIVE-FFI-01 A–E ACCEPTED AND CLOSED; FAST-FORWARD MERGED; FEATURE CLEANUP VERIFIED.** Main integrated at 6b2e978ac899b78305f50ee3ae20ea6cbd3c7d6d; operator approved architecture and A–E on 2026-11-25, A–E explicitly accepted; final merge and cleanup authorized on feature/archive-ffi-01.
