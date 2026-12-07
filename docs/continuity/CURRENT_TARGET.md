@@ -1,3 +1,9 @@
+# UC-NET.04.E — shared FileSystem Cargo identity
+
+Archive now declares the same FileSystem main-branch Git source as FileTransfer and Networking. No archive algorithm or format change. Standalone Cargo.lock files require actual Cargo resolution; the existing Networking self-hosted integration run will capture generated locks before closure. The prior standalone locked checks are not claimed for this manifest change.
+
+---
+
 # UC-NET.04 integration note — 2026-12-07
 
 RVA V3 remains independently usable; UC will link Archive Core into Networking native image for ModFileTransfer. Shared FileSystem Core Cargo identity must be resolved with other consumers; old pinned rev will be reconciled with main at transfer integration, not changed in this documentation increment. No archive format/algorithm change. Windows/Linux self-hosted only; no macOS/hosted/release. [Canonical UC-NET.04](https://github.com/nusretm/remvibe_update_center_common/blob/main/docs/continuity/UC_NET_04.md).
