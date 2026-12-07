@@ -1,3 +1,9 @@
+# UC-NET.04 — Archive shared dependency lock resolved
+
+Networking Windows integration CI run 47840712425 / job 146703302314 resolved all three standalone Archive locks with Cargo. Each resolves FileSystem Core from main at 14703ab32e62b1522e9645cb6483ab661e5d7d02; generated lock content is committed (normalized LF only). Combined native hybrid transfer passed in the same CI run. Standalone Archive runtime tests were not rerun. Archive algorithms remain unchanged.
+
+---
+
 # UC-NET.04.E — shared FileSystem Cargo identity
 
 Archive now declares the same FileSystem main-branch Git source as FileTransfer and Networking. No archive algorithm or format change. Standalone Cargo.lock files require actual Cargo resolution; the existing Networking self-hosted integration run will capture generated locks before closure. The prior standalone locked checks are not claimed for this manifest change.

@@ -320,7 +320,7 @@ dependencies = [
 [[package]]
 name = "remvibe_filesystem_core"
 version = "0.1.0"
-source = "git+https://github.com/nusretm/remvibe_filesystem.git?rev=3942a39bbdecf84144709e899b986fe19c6b8c06#3942a39bbdecf84144709e899b986fe19c6b8c06"
+source = "git+https://github.com/nusretm/remvibe_filesystem.git?branch=main#14703ab32e62b1522e9645cb6483ab661e5d7d02"
 dependencies = [
  "libc",
  "notify",
